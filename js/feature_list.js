@@ -127,7 +127,7 @@ const FEATURE_LIST = {
   {
    "t": "Bedienung und Komfort",
    "items": [
-    "Maus, Tastatur, Controller (Xbox, PlayStation, Switch – mit passenden Tastensymbolen) und Touch.",
+    "Maus, Tastatur und Touch.",
     "<strong>Animationen beschleunigen:</strong> jederzeit mit Leertaste, Enter, A-Taste oder Tipp vorspulen, dazu „Schnelle Animationen“.",
     "Einstellungen in der Ansicht <strong>„Einfach“</strong> (nur das Wichtigste) oder <strong>„Alle Einstellungen“</strong>.",
     "Textgröße in vier Stufen, „Sanfte Effekte“, Farbenblind-Modus.",
@@ -138,7 +138,7 @@ const FEATURE_LIST = {
   {
    "t": "Steam",
    "items": [
-    "Windows, macOS, Linux und Steam Deck (Vollbild, Controller, Bildschirmtastatur, lesbare Schrift).",
+    "Windows, macOS, Linux und Steam Deck (Vollbild, Bildschirmtastatur, lesbare Schrift).",
     "Steam Cloud für Spielstand und persönliche Einstellungen.",
     "Steam-Erfolge, Status für Freunde.",
     "Fehler melden direkt aus dem Spiel.",
@@ -277,7 +277,7 @@ const FEATURE_LIST = {
   {
    "t": "Controls and comfort",
    "items": [
-    "Mouse, keyboard, controller (Xbox, PlayStation, Switch – with matching button icons) and touch.",
+    "Mouse, keyboard and touch.",
     "<strong>Speed up animations:</strong> fast-forward any time with Space, Enter, the A button or a tap, plus \"Fast animations\".",
     "Settings in a <strong>\"Simple\"</strong> view (just the essentials) or <strong>\"All settings\"</strong>.",
     "Text size in four steps, \"Gentle effects\", colour-blind mode.",
@@ -288,7 +288,7 @@ const FEATURE_LIST = {
   {
    "t": "Steam",
    "items": [
-    "Windows, macOS, Linux and Steam Deck (fullscreen, controller, on-screen keyboard, readable text).",
+    "Windows, macOS, Linux and Steam Deck (fullscreen, on-screen keyboard, readable text).",
     "Steam Cloud for your save data and personal settings.",
     "Steam achievements, status for friends.",
     "Report a bug right from the game.",
