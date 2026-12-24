@@ -64,7 +64,7 @@ const FEATURE_LIST = {
   {
    "t": "Welt-Extras",
    "items": [
-    "Jede der neun Welten hat ihr eigenes Extra zum Freispielen: Turbo-Lader, Zweiter Controller, Extra-Leben, Strahlenpistole, Gleiches Niveau, Übersetzer, Rettung in letzter Sekunde, Es lebt!, Gestaltwandel."
+    "Jede der neun Welten hat ihr eigenes Extra zum Freispielen: Turbo-Lader, Zweiter Controller, Extra-Leben, Atom, Gleiches Niveau, Übersetzer, Rettung in letzter Sekunde, Es lebt!, Gestaltwandel."
    ]
   },
   {
@@ -214,7 +214,7 @@ const FEATURE_LIST = {
   {
    "t": "World extras",
    "items": [
-    "Each of the nine worlds has its own extra to unlock: Turbo Loader, Second Controller, Extra Life, Ray Gun, Same Level, Translator, Last-Second Rescue, It's Alive!, Shapeshift."
+    "Each of the nine worlds has its own extra to unlock: Turbo Loader, Second Controller, Extra Life, Atom, Same Level, Translator, Last-Second Rescue, It's Alive!, Shapeshift."
    ]
   },
   {
