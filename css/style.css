@@ -82,7 +82,7 @@ p { margin: 0 0 1em; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--cream); text-decoration: none; font-family: var(--display); font-size: 1.15rem; white-space: nowrap; }
 .brand img { border-radius: 8px; }
 .nav { display: flex; gap: 4px; margin-left: auto; }
-.nav a { color: var(--text-dim); text-decoration: none; font-family: var(--display); padding: 8px 12px; border-radius: 999px; transition: color .2s, background .2s; }
+.nav a { color: var(--text-dim); text-decoration: none; white-space: nowrap; font-family: var(--display); padding: 8px 12px; border-radius: 999px; transition: color .2s, background .2s; }
 .nav a:hover { color: var(--cream); background: rgba(255, 238, 204, .08); }
 
 /* Sprachumschalter: Schieber in Lachs wie die Hauptaktion im Spiel */
@@ -90,7 +90,7 @@ p { margin: 0 0 1em; }
 .lang-thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: 999px; background: linear-gradient(var(--salmon) 50%, var(--salmon-2) 50%); box-shadow: inset 0 0 0 2px var(--salmon-edge); transition: transform .28s cubic-bezier(.3, 1.4, .5, 1); }
 .lang[data-active="de"] .lang-thumb { transform: translateX(100%); }
 .lang[data-active="zh"] .lang-thumb { transform: translateX(200%); }
-.lang button { position: relative; z-index: 1; background: none; border: 0; color: var(--text-dim); font-family: var(--display); padding: 6px 14px; min-width: 48px; min-height: 36px; cursor: pointer; transition: color .2s; }
+.lang button { position: relative; z-index: 1; background: none; border: 0; color: var(--text-dim); font-family: var(--display); padding: 6px 14px; min-width: 48px; min-height: 36px; white-space: nowrap; cursor: pointer; transition: color .2s; }
 .lang button[aria-pressed="true"] { color: #4a1f18; }
 
 .menu-btn { display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(255, 238, 204, .2); background: rgba(255, 238, 204, .06); cursor: pointer; padding: 0; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
@@ -285,6 +285,13 @@ dialog::backdrop { background: rgba(5, 8, 18, .86); backdrop-filter: blur(4px); 
 .legal-body p { color: var(--text); }
 
 /* ------------------------------------------------------------------ Bildschirmgrößen */
+/* Schmale Fenster und Tablets quer: Menü enger, damit nichts umbricht */
+@media (max-width: 1120px) {
+  .topbar { gap: 10px; padding-inline: 16px; }
+  .nav { gap: 0; }
+  .nav a { padding: 8px 7px; font-size: .92rem; }
+  .lang button { padding: 6px 8px; min-width: 44px; }
+}
 @media (max-width: 980px) {
   .packs { grid-template-columns: 1fr; max-width: 620px; margin: 0 auto; gap: 34px; }
   .rivals { grid-template-columns: repeat(2, 1fr); }
