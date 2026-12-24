@@ -58,3 +58,7 @@ Dritte Sprache „中文“ im Sprachumschalter (Schieber mit drei Feldern), `pi
 - Funktionskarten: Titel mindestens so hoch wie die Wert-Münze, damit sie bei einzeiligen (chinesischen) Titeln den Text nicht berührt.
 
 Lokal geprüft (Desktop und Handy-Breite, alle Bilder laden, keine Fehler in der Konsole); **noch nicht hochgeladen** — macht der Nutzer selbst.
+
+## Stand 2026-12-23
+
+Neu: alle Spielbilder (`assets/img/shots`, DE/EN/ZH, samt Vorschaubildern), die drei Trailer (`assets/video/trailer_{de,en,zh}.mp4`, beginnen jetzt mit dem Spiel) und ihre Poster (`assets/img/trailer-poster-{de,en,zh}.jpg`, Sekunde 11,2 / 11,3 / 10,4), Welt-Extra „Atom“ statt „Strahlenpistole“ in `js/feature_list.js` und `js/feature_list_zh.js`. Kopfzeile: Zwischen 861 und 1120 px Breite ist das Menü enger gesetzt, „So geht’s“ und „中文“ brechen nicht mehr um. Im Browser geprüft (DE/EN/ZH, Desktop, Tablet und Handy). **Noch nicht hochgeladen** — macht der Nutzer selbst.
