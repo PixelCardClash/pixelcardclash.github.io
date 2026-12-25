@@ -21,6 +21,7 @@ const FEATURE_LIST = {
     "<strong>Sechs Herausforderungen</strong> mit festen Regeln und Gegnern: Blindflug, Außenseiter, Verkehrte Welt, Zeitnot, Glücksspiel, Endgegner.",
     "<strong>Rivalen-Turnier:</strong> mit eigenem Stapel nacheinander gegen alle vier Rivalen, Extraleben, nach jedem Sieg ein Vorteil (z. B. Spion, Neu ziehen, Bollwerk, Joker-Karte) und ein Kartentausch.",
     "<strong>Wochen-Turnier:</strong> jede Woche ein Turnier mit gleichem Start für alle.",
+    "<strong>Wochenwertung unter Freunden:</strong> Deine Duell-Punkte der Woche im Vergleich mit deinen Steam-Freunden, jeden Montag neu.",
     "<strong>Meisterschaft je Welt:</strong> Bronze, Silber, Gold und Diamant.",
     "<strong>Übungsduell mit Kiki</strong> zum Einstieg, jederzeit wiederholbar."
    ]
@@ -86,7 +87,8 @@ const FEATURE_LIST = {
   {
    "t": "Sammeln und Freischalten",
    "items": [
-    "Sammelalbum mit Silhouetten für unentdeckte Karten und bis zu drei Sternen je Karte.",
+    "Sammelalbum, das du mit Holo-Karten füllst, mit bis zu drei Sternen je Karte.",
+    "Vierer-Gruppen wie im Quartett: Hast du alle vier Karten im Album, tragen sie ein goldenes Siegel, auch im Spiel.",
     "Vier Seltenheitsstufen.",
     "Holo-Karten aus kostenlosen Booster-Packs, nie käuflich; doppelte werden zu Glanzstaub, daraus lassen sich fehlende Holo-Karten herstellen.",
     "Scharten im Kartenrahmen für jeden Sieg, ab 50 Siegen golden.",
@@ -98,7 +100,7 @@ const FEATURE_LIST = {
   {
    "t": "Statistik und Analyse",
    "items": [
-    "47 Erfolge, auch auf Steam.",
+    "56 Erfolge, auch auf Steam.",
     "Spielanalyse mit Verlauf, Wendepunkten und Führungswechseln, dazu zwei Sätze, warum du gewonnen oder verloren hast, und ein Tipp.",
     "„Was wäre gewesen?“ nach knappen Niederlagen.",
     "Bestwerte, Formkurve, Statistik je Welt und je Rivale."
@@ -157,7 +159,7 @@ const FEATURE_LIST = {
   {
    "t": "The game",
    "items": [
-    "The classic top-trumps duel as a retro pixel game: draw a card, pick a stat, compare – CLASH! The higher value wins your opponent's card.",
+    "The schoolyard stat-battle duel as a retro pixel game: draw a card, pick a stat, compare – CLASH! The higher value wins your opponent's card.",
     "A tie fills a pot that goes to the next decided round.",
     "Instead of a stat you can also pick the card's average.",
     "A match takes a few minutes; \"Continue later\" at any time, and the game saves automatically when you close it."
@@ -171,6 +173,7 @@ const FEATURE_LIST = {
     "<strong>Six challenges</strong> with fixed rules and opponents: Blind Flight, Underdog, Upside Down, Time Pressure, Gamble, Final Boss.",
     "<strong>Rival Tournament:</strong> face all four rivals in a row with your own deck, extra lives, a perk after every win (e.g. Spy, Redraw, Bulwark, Joker Card) and a card swap.",
     "<strong>Weekly Tournament:</strong> every week a tournament with the same start for everyone.",
+    "<strong>Weekly ranking among friends:</strong> your duel points of the week compared with your Steam friends, starting fresh every Monday.",
     "<strong>Mastery per world:</strong> bronze, silver, gold and diamond.",
     "<strong>Practice duel with Kiki</strong> to get started, repeatable at any time."
    ]
@@ -236,7 +239,8 @@ const FEATURE_LIST = {
   {
    "t": "Collect and unlock",
    "items": [
-    "Card album with silhouettes for undiscovered cards and up to three stars per card.",
+    "Card album that you fill with holo cards, with up to three stars per card.",
+    "Sets of four: once all four cards are in your album, they carry a golden seal, in matches too.",
     "Four rarity levels.",
     "Holo cards from free booster packs, never for sale; duplicates turn into shine dust you can craft missing holo cards with.",
     "Notches in the card frame for every win, golden from 50 wins.",
@@ -248,7 +252,7 @@ const FEATURE_LIST = {
   {
    "t": "Stats and analysis",
    "items": [
-    "47 achievements, also on Steam.",
+    "56 achievements, also on Steam.",
     "Match analysis with the course of the match, turning points and lead changes, plus two sentences on why you won or lost and a tip.",
     "\"What if?\" after close defeats.",
     "Best records, form curve, stats per world and per rival."
