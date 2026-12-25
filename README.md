@@ -62,3 +62,7 @@ Lokal geprüft (Desktop und Handy-Breite, alle Bilder laden, keine Fehler in der
 ## Stand 2026-12-23
 
 Neu: alle Spielbilder (`assets/img/shots`, DE/EN/ZH, samt Vorschaubildern), die drei Trailer (`assets/video/trailer_{de,en,zh}.mp4`, beginnen jetzt mit dem Spiel) und ihre Poster (`assets/img/trailer-poster-{de,en,zh}.jpg`, Sekunde 11,2 / 11,3 / 10,4), Welt-Extra „Atom“ statt „Strahlenpistole“ in `js/feature_list.js` und `js/feature_list_zh.js`. Kopfzeile: Zwischen 861 und 1120 px Breite ist das Menü enger gesetzt, „So geht’s“ und „中文“ brechen nicht mehr um. Im Browser geprüft (DE/EN/ZH, Desktop, Tablet und Handy). **Noch nicht hochgeladen** — macht der Nutzer selbst.
+
+## Stand 2026-12-24
+
+Texte korrigiert (DE/EN/ZH): 56 statt 47 Erfolge, „top-trumps“ (Marke) durch „stat-battle“ ersetzt, Erscheinungstermin 11. Januar 2027 statt „Bald erhältlich“, Funktionsliste mit Wochenwertung und Vierer-Gruppen, Album ohne die überholten Silhouetten. Neu hochzuladen: `index.html`, `js/i18n.js`, `js/feature_list.js`, `js/feature_list_zh.js`. **Nach dem Start am 11. Januar** `hero.soon` und die beiden Beschreibungen in `index.html` auf „Jetzt erhältlich“ ändern.
